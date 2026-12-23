@@ -80,7 +80,8 @@
       .resume-body > section { padding-top: 4px; }
       h2 { font-size: 1.1rem; margin-bottom: 4px; }
       section + section { margin-top: 4px; }
-      .project-summary + .project-heading { margin-top: 4px; }
+      .project-summary { margin-top: 3px; }
+      .project-summary + .project-heading { margin-top: 3px; }
       .project-summary li + li, .credentials li + li, .spoken-languages li + li { margin-top: 1px; }
       .skill-categories li + li { margin-top: 1px; }
       .spoken-languages { display: flex; flex-wrap: wrap; gap: 0 24px; }
@@ -131,17 +132,27 @@
           <li><strong>Containers</strong> — Docker, Docker Compose, Kubernetes</li>
           <li><strong>CI/CD &amp; Automation</strong> — GitHub Actions, Argo CD, AWS CodePipeline, CodeDeploy, GitOps, release versioning and rollback, GitHub Secrets, branch protection</li>
           <li><strong>Infrastructure as Code</strong> — AWS CloudFormation</li>
-          <li><strong>Networking &amp; Monitoring</strong> — VPC, security groups, Route 53, load balancing, Auto Scaling, CloudWatch</li>
+          <li><strong>Networking</strong> — IPv4 subnetting, VLANs, 802.1Q trunking, inter-VLAN routing, DHCP, extended ACLs, network troubleshooting, VPC, security groups, Route 53</li>
+          <li><strong>Monitoring &amp; Scaling</strong> — CloudWatch, load balancing, Auto Scaling</li>
           <li><strong>Databases</strong> — MySQL, MongoDB, Amazon RDS, DynamoDB</li>
           <li><strong>Data &amp; Analytics</strong> — ETL, Star Schema design, EDA, Jupyter Notebook, RapidMiner, Power BI, dashboard development</li>
           <li><strong>Testing &amp; Mobile</strong> — Playwright, automated testing, API health checks, React Native, Expo</li>
-          <li><strong>Developer Tools</strong> — Git, GitHub Container Registry, AWS CLI</li>
+          <li><strong>Developer Tools</strong> — Git, GitHub Container Registry, AWS CLI, Cisco Packet Tracer</li>
           <li><strong>Programming Languages</strong> — Python, C, C++, JavaScript, TypeScript, SQL</li>
         </ul>
       </section>
 
       <section aria-labelledby="projects">
         <h2 id="projects">Projects</h2>
+        <div class="project-heading">
+          <h3>Office Network Lab</h3>
+          <span>2026</span>
+        </div>
+        <ul class="project-summary">
+          <li>A simulated office network separating IT, Staff, Guest, and Server segments using Cisco Packet Tracer.</li>
+          <li>Configured VLANs, 802.1Q trunking, inter-VLAN routing, DHCP, and extended ACLs; verified access policies and documented troubleshooting.</li>
+        </ul>
+
         <div class="project-heading">
           <h3>Personal Portfolio Website on AWS S3</h3>
           <span>2026</span>
