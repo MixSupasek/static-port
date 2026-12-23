@@ -27,6 +27,8 @@ test('contact links remain usable and projects have no links', async ({ page }) 
     .toHaveAttribute('href', 'mailto:mix.supasek@gmail.com');
   await expect(page.getByRole('link', { name: '0954847401' }))
     .toHaveAttribute('href', 'tel:+66954847401');
+  await expect(page.getByRole('link', { name: 'linkedin.com/in/supasek-sangkat-3a5498452', exact: true }))
+    .toHaveAttribute('href', 'https://www.linkedin.com/in/supasek-sangkat-3a5498452/');
   const projectLinks = page.locator('section[aria-labelledby="projects"] a');
   await expect(projectLinks).toHaveCount(0);
   await expect(page.getByRole('link', { name: 'github.com/MixSupasek', exact: true }))
