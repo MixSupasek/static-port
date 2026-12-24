@@ -73,7 +73,7 @@
     @page { size: A4; margin: 8mm 10mm; }
 
     @media print {
-      :root { background: white; font-size: 9pt; line-height: 1.25; }
+      :root { background: white; font-size: 9pt; line-height: 1.22; }
       h1 { font-size: 23pt; }
       .resume { margin: 0; max-width: none; padding: 0; box-shadow: none; }
       .resume-header { grid-template-columns: minmax(0, 1fr) 18mm; padding-bottom: 8px; }
@@ -135,11 +135,12 @@
           <li><strong>Containers</strong> — Docker, Docker Compose, Kubernetes</li>
           <li><strong>CI/CD &amp; Automation</strong> — GitHub Actions, Argo CD, AWS CodePipeline, CodeDeploy, GitOps, release versioning and rollback, GitHub Secrets, branch protection</li>
           <li><strong>Infrastructure as Code</strong> — AWS CloudFormation</li>
-          <li><strong>Networking</strong> — IPv4 subnetting, VLANs, 802.1Q trunking, inter-VLAN routing, DHCP, extended ACLs, network troubleshooting, VPC, security groups, Route 53</li>
+          <li><strong>Networking</strong> — IPv4 subnetting, VLANs, 802.1Q trunking, inter-VLAN routing, static routing, OSPF, failover testing, DHCP, DNS, extended ACLs, Ping/Traceroute, VPC, security groups, Route 53</li>
           <li><strong>Monitoring &amp; Scaling</strong> — CloudWatch, load balancing, Auto Scaling</li>
           <li><strong>Databases</strong> — MySQL, MongoDB, Amazon RDS, DynamoDB</li>
           <li><strong>Data &amp; Analytics</strong> — ETL, Star Schema design, EDA, Jupyter Notebook, RapidMiner, Power BI, dashboard development</li>
           <li><strong>Testing &amp; Mobile</strong> — Playwright, automated testing, API health checks, React Native, Expo</li>
+          <li><strong>Network Documentation</strong> — Topology diagrams, IP/port inventories, configuration backups, outage runbooks</li>
           <li><strong>Developer Tools</strong> — Git, GitHub Container Registry, AWS CLI, Cisco Packet Tracer</li>
           <li><strong>Programming Languages</strong> — Python, C, C++, JavaScript, TypeScript, SQL</li>
         </ul>
@@ -147,6 +148,15 @@
 
       <section aria-labelledby="projects">
         <h2 id="projects">Projects</h2>
+        <div class="project-heading">
+          <h3>Multi-Branch Network Lab — OSPF &amp; Failover</h3>
+          <span>2026</span>
+        </div>
+        <ul class="project-summary">
+          <li>A three-site network simulation connecting headquarters and two branches with redundant links and centralized DNS and web services.</li>
+          <li>Migrated static routes to OSPF, configured DHCP and DNS, verified failover and recovery, and documented configurations, IP/port inventories, and outage procedures.</li>
+        </ul>
+
         <div class="project-heading">
           <h3>Office Network Lab</h3>
           <span>2026</span>
@@ -181,15 +191,6 @@
         <ul class="project-summary">
           <li>A mobile application for posting and finding tasks within the university community.</li>
           <li>Contributed to mobile development and helped with basic functionality testing.</li>
-        </ul>
-
-        <div class="project-heading">
-          <h3>Football Player Market Value Data Warehouse</h3>
-          <span>2026</span>
-        </div>
-        <ul class="project-summary">
-          <li>A team project analyzing football player market values and performance across two seasons using a data warehouse and Power BI dashboard.</li>
-          <li>Collaborated on data cleaning, ETL, Star Schema design, and exploratory analysis to integrate player statistics, clubs, and market valuations.</li>
         </ul>
 
         <div class="project-heading">
